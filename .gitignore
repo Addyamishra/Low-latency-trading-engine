@@ -1,0 +1,72 @@
+# Executables and Binaries
+hftsim
+orderbook_test
+orderbook_detailed_test
+matching_engine_test
+market_data_test
+*.exe
+*.out
+*.app
+
+# Build Artifacts
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.so.*
+*.dylib
+*.dll
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile.cmake
+build/
+out/
+_deps/
+
+# IDE and Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.AppleDouble
+.LSOverride
+*.sublime-project
+*.sublime-workspace
+*.iml
+.classpath
+.cproject
+.settings/
+
+# Dependencies
+.conan/
+conan.lock
+vcpkg_installed/
+
+# Temporary and Backup Files
+*.bak
+*.backup
+*.tmp
+*.temp
+*.log
+
+# Test Outputs
+test_output/
+tmp/
+*.csv.bak
+
+# OS-specific
+Thumbs.db
+.Thumbs.db
+
+# IDE generated files
+*.code-workspace
+*.ninja
+.ninja_log
+.ninja_deps
+build/
